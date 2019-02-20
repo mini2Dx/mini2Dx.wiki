@@ -19,7 +19,7 @@ You can load the particle effect using mini2Dx's [ParticleEffect class](http://j
 		effect.start();
 ```
 
-If you particle effect is used a lot in your game, it is good to load the effect into a [ParticleEffectPool](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/graphics/ParticleEffectPool.html).
+If your particle effect is used a lot in your game, it is good to load the effect into a [ParticleEffectPool](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/graphics/ParticleEffectPool.html).
 
 ```java
 ParticleEffectPool pool = new ParticleEffectPool(effect, 0, 70);
