@@ -19,7 +19,7 @@ In the example below, we assume there are 2 buttons available for navigation. Th
 Modal modal = ...;
 
 Button button1 = ...;
-Button button1 = ...;
+Button button2 = ...;
 
 modal.add(button1);
 modal.add(button2);
