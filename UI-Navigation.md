@@ -49,7 +49,7 @@ By default the UiContainer assumes mouse-based navigation on desktop. To enable 
 uiContainer.setKeyboardNavigationEnabled(true);
 ```
 
-## Hot-keys
+## Hot-keys
 
 If you want some elements to be hot-keyable (e.g. pressing Q instead of having to select an element), each [Navigatable](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/ui/element/Navigatable.html) implementation supports mapping [Actionable](https://mini2dx.org/javadoc/1.3.0/org/mini2Dx/ui/element/Actionable.html) elements as hot key actions.
 
