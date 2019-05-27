@@ -12,6 +12,7 @@
 
 **Graphics**
 * [Rendering](https://github.com/mini2Dx/mini2Dx/wiki/Rendering)
+* [Viewports](https://github.com/mini2Dx/mini2Dx/wiki/Viewports)
 * [Moving a sprite across the screen](https://github.com/mini2Dx/mini2Dx/wiki/Moving-a-sprite-across-the-screen)
 * [Fonts](https://github.com/mini2Dx/mini2Dx/wiki/Fonts)
 * [Tiled Maps](https://github.com/mini2Dx/mini2Dx/wiki/Tiled-Maps)
