@@ -27,6 +27,8 @@ mini2Dx-artemis-odb provides several classes to integrate artemis-odb with mini2
 * [InterpolatingEntitySystem](http://mini2dx.org/javadoc/1.2.0/com/artemis/system/InterpolatingEntitySystem.html)
 * [RenderingEntitySystem](http://mini2dx.org/javadoc/1.2.0/com/artemis/system/RenderingEntitySystem.html)
 
+Note: Any systems extending RenderingEntitySystem should be added last to the World Configuration.
+
 Example
 ------------------------------
 
