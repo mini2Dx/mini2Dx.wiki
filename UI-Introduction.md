@@ -17,17 +17,15 @@ project(":core") {
 }
 ```
 
-## Introduction
-
-The principle behind mini2Dx-ui is to write your UI once and be capable of it working on every device with any input source and little code change. To achieve this, the UI framework uses a [responsive design pattern](https://en.wikipedia.org/wiki/Responsive_web_design) (though non-responsive UI is also supported). This is explained below.
-
 ## Pixel System
 
 By default, all UI elements use a pixel coordinate system where you can configure the X, Y, width and height values of the elements.
 
 ## Grid Layout System
 
-Alternatively, UI elements can use a flex layout system to order elements. The flex layout can be provided with a column size (where the screen is split into 12 columns) or a pixel size. Additionally, you can use different values based on the ScreenSize.
+Alternatively, UI elements can use a flex layout system to order elements. This allows you to change the UI automatically based on the screen size.
+
+The flex layout can be provided with a column size (where the screen is split into 12 columns) or a pixel size. Additionally, you can use different values based on the ScreenSize.
 
 These [ScreenSize](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/ui/layout/ScreenSize.html) values are defined as follows:
 
