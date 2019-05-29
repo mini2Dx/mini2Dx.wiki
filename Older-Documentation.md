@@ -1,4 +1,8 @@
-**1.3.0 Documentation**
+**1.4.x to 1.7.x Documentation**
+* [UiElements](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-1.4.0)
+* [UiElements XML](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML-1.4.0)
+
+**1.3.x Documentation**
 * [UiElements](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-1.3.0)
 * [UiElements XML](https://github.com/mini2Dx/mini2Dx/wiki/UiElements-XML-1.3.0)
 
