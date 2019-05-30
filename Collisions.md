@@ -1,8 +1,8 @@
 mini2Dx provides several classes for storing collision data depending on how you want to handle collisions.
 
-## Quads
+## PointQuadTree
 
-The [Quad](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/collisions/Quad.html) and [CollisionPoint](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/engine/geom/CollisionPoint.html) classes are useful if all your objects are moving freely and their collision area is represented by a point coordinate.
+The [PointQuadTree](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/core/collisions/PointQuadTree.html) and [CollisionPoint](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/core/engine/geom/CollisionPoint.html) classes are useful if all your objects are moving freely and their collision area is represented by a point coordinate.
 
 ```java
 QuadTree<CollisionPoint> collisions = new PointQuadTree<>(4, 2, 0, 0, 640, 320);
@@ -16,12 +16,12 @@ List<CollisionPoint> collisionsInArea = new ArrayList<CollisionPoint>();
 collisions.getElementsWithinArea(collisionsInArea, new CollisionBox(2, 2, 6, 6));
 ```
 
-## RegionQuads
+## RegionQuadTree
 
-The [RegionQuad](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/collisions/RegionQuad.html) and [CollisionBox](http://javadoc.mini2dx.org/latest/org/mini2Dx/core/engine/geom/CollisionBox.html) classes are useful if all your objects are moving freely and their collision area is represented by a rectangle.
+The [RegionQuadTree](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/core/collisions/RegionQuadTree.html) and [CollisionBox](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/core/engine/geom/CollisionBox.html) classes are useful if all your objects are moving freely and their collision area is represented by a rectangle.
 
 ```java
-RegionQuad<CollisionBox> collisions = new RegionQuad<CollisionBox>();
+RegionQuadTree<CollisionBox> collisions = new RegionQuadTree<CollisionBox>();
 //Add a collision
 collisions.add(new CollisionBox(4f, 4f, 2f, 2f));
 //Get all collisions in an area
