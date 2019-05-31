@@ -42,7 +42,7 @@ For any [ParentUiElement](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/ui/eleme
 
 ## Div
 
-[Div](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/ui/element/Column.html) is the default implementation of [ParentUiElement](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/ui/element/ParentUiElement.html).
+[Div](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/ui/element/Div.html) is the default implementation of [ParentUiElement](https://mini2dx.org/javadoc/1.9.2/org/mini2Dx/ui/element/ParentUiElement.html).
 
 ## Button
 
