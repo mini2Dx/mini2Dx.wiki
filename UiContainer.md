@@ -32,8 +32,8 @@ public class UiContainerExample extends BasicGame {
                 //Wait for asset manager to finish loading assets
                 return;
         }
-        if(!uiContainer.isThemeApplied()) {
-                uiContainer.setTheme(assetManager.get(UiTheme.DEFAULT_THEME_FILENAME, UiTheme.class));
+        if(!UiContainer.isThemeApplied()) {
+                UiContainer.setTheme(assetManager.get(UiTheme.DEFAULT_THEME_FILENAME, UiTheme.class));
         }
         uiContainer.update(delta);
     }
