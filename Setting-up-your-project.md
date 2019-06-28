@@ -3,7 +3,7 @@
 * [OpenJDK 8 (Hotspot)](https://adoptopenjdk.net/)
 * [Android SDK](http://developer.android.com/sdk/installing/index.html?pkg=tools) (If developing for Android)
 
-**Note:** mini2Dx will be sticking with Java 7 until Android fully supports Java 8.
+**Note:** Android only supports a subset of Java 8 features (see [here](https://developer.android.com/studio/write/java8-support))
 
 ## mini2Dx Project Generator
 
