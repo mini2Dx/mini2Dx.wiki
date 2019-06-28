@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* [Java Development Kit 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+* [OpenJDK 8 (Hotspot)](https://adoptopenjdk.net/)
 * [Android SDK](http://developer.android.com/sdk/installing/index.html?pkg=tools) (If developing for Android)
 
 **Note:** mini2Dx will be sticking with Java 7 until Android fully supports Java 8.
