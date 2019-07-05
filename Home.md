@@ -8,6 +8,7 @@ Welcome to the mini2Dx wiki! For Javadocs and Downloads, see the [official mini2
   * [Setting up your project](https://github.com/mini2Dx/mini2Dx/wiki/Setting-up-your-project)
     * [Importing into Eclipse](https://github.com/mini2Dx/mini2Dx/wiki/Eclipse)
     * [Importing into IntelliJ](https://github.com/mini2Dx/mini2Dx/wiki/IntelliJ)
+    * [Importing into Apache NetBeans](https://github.com/mini2Dx/mini2Dx/wiki/Apache-NetBeans)
     * [Using the command line](https://github.com/mini2Dx/mini2Dx/wiki/Command-Line)
     * [Updating mini2Dx](https://github.com/mini2Dx/mini2Dx/wiki/Updating-mini2Dx)
   * [Basic concepts](https://github.com/mini2Dx/mini2Dx/wiki/Basic-Concepts)
