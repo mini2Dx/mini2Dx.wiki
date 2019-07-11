@@ -3,7 +3,7 @@ Mini2Dx comes with built-in support for rendering [Tiled](http://www.mapeditor.o
 Set Up
 ------------------------------
 
-First add the mini2Dx-ui dependency to your core project.
+First add the mini2Dx-tiled dependency to your core project.
 
 ```gradle
 project(":core") {
