@@ -29,3 +29,7 @@ List<CollisionBox> collisionsInArea = new ArrayList<CollisionBox>();
 collisions.getElementsWithinRegion(collisionsInArea, new Rectangle(0f, 0f, 2f, 2f));
 //collisionsInArea now has a list of collisions intersecting or within the rectangle's area
 ```
+
+## Connecting to Entities
+
+If you are using an entity-component-system pattern, a good approach for associating a ```CollisionShape``` with an entity is to pass the entity ID into the constructor of the ```CollisionShape``` (which can be returned via ```getId()```) and then looking up the entity by id when resolving collisions.
