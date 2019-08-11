@@ -10,9 +10,9 @@
 mini2Dx uses [Gradle](http://gradle.org/) as its build system. However, setting up a gradle project from scratch can be tricky. So mini2Dx uses a modified version of the LibGDX project generator to generate a basic project template for you.
 
 First, download the project generator for your platform.
-* [mini2Dx Project Generator - Windows](https://github.com/mini2Dx/mini2Dx-project-generator/releases/download/v1.2.3/mini2Dx-project-generator-windows.zip)
-* [mini2Dx Project Generator - Mac OS X](https://github.com/mini2Dx/mini2Dx-project-generator/releases/download/v1.2.3/mini2Dx-project-generator-mac.zip)
-* [mini2Dx Project Generator - Linux](https://github.com/mini2Dx/mini2Dx-project-generator/releases/download/v1.2.3/mini2Dx-project-generator-linux.zip)
+* [mini2Dx Project Generator - Windows](https://github.com/mini2Dx/mini2Dx-project-generator/releases/download/v1.2.4/mini2Dx-project-generator-windows.zip)
+* [mini2Dx Project Generator - Mac OS X](https://github.com/mini2Dx/mini2Dx-project-generator/releases/download/v1.2.4/mini2Dx-project-generator-mac.zip)
+* [mini2Dx Project Generator - Linux](https://github.com/mini2Dx/mini2Dx-project-generator/releases/download/v1.2.4/mini2Dx-project-generator-linux.zip)
 
 Unzip the tool and run the app. The following window will appear.
 
