@@ -1,9 +1,50 @@
 ## Prerequisites
 
-* [OpenJDK 8 (Hotspot)](https://adoptopenjdk.net/)
-* [Android SDK](http://developer.android.com/sdk/installing/index.html?pkg=tools) (If developing for Android)
+Download and install [OpenJDK 8 (Hotspot)](https://adoptopenjdk.net/)
 
-**Note:** Android only supports a subset of Java 8 features (see [here](https://developer.android.com/studio/write/java8-support))
+Ensure that the JAVA_HOME environment is set up (more info [here](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux)).
+
+### Android Setup
+
+**Note:** Android only supports a subset of Java 8+ features (see [here](https://developer.android.com/studio/write/java8-support))
+
+Download the Command Line Only Tools.
+
+* [Android SDK](https://developer.android.com/studio#command-tools)
+
+Create the ANDROID_HOME directory.
+
+```
+Windows: %USERPROFILE%\Documents\Tools\android-sdk
+Mac/Linux: ~/Tools/android-sdk
+```
+
+Add the ANDROID_HOME environment variable similar to how JAVA_HOME was set up above.
+
+Copy the Command Line Tools to the ANDROID_HOME/cmdline-tools directory. Your directories should look like:
+
+```
+Windows: %USERPROFILE%\Documents\Tools\android-sdk\cmdline-tools\tools\bin
+Mac/Linux: ~/Tools/android-sdk/cmdline-tools/tools/bin
+```
+
+Add the _cmdline-tools/tools/bin_ to your PATH.
+
+Next, set up your keystore.
+
+**Windows**
+
+```
+mkdir %USERPROFILE%\.android
+keytool -genkey -v -keystore %USERPROFILE%\.android\debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000
+```
+
+**Mac/Linux**
+
+```
+mkdir ~/.android
+keytool -genkey -v -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000
+```
 
 ## mini2Dx Project Generator
 
