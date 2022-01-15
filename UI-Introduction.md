@@ -1,4 +1,4 @@
-The common method for adding UI to your mini2Dx game is to use the mini2Dx-ui framework, however LibGDX's [Scene2D](https://github.com/libgdx/libgdx/wiki/Scene2d) is also supported by the Graphics class.
+The common method for adding UI to your mini2Dx game is to use the mini2Dx-ui framework, however LibGDX's [Scene2D](https://libgdx.com/wiki/graphics/2d/scene2d/scene2d-ui) is also supported by the Graphics class.
 
 ## Set Up
 
