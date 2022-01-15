@@ -1,6 +1,6 @@
 mini2Dx-ui comes with a pre-built theme named ```default-mdx-theme``` based on [Kenney's UI Pack](http://kenney.nl/assets/ui-pack). However you can easily create your own themes.
 
-First, you'll need to create a packed [TextureAtlas](https://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/TextureAtlas.html) using the [Texture Pack Tool](https://github.com/libgdx/libgdx/wiki/Texture-packer). You can see the default theme's textures unpacked [here](https://github.com/mini2Dx/mini2Dx/tree/master/ui/default-mdx-theme) and post-packing [here](https://github.com/mini2Dx/mini2Dx/tree/master/ui/src/main/resources).
+First, you'll need to create a packed [TextureAtlas](https://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/graphics/g2d/TextureAtlas.html) using the [Texture Pack Tool](https://libgdx.com/wiki/tools/texture-packer). You can see the default theme's textures unpacked [here](https://github.com/mini2Dx/mini2Dx/tree/master/ui/default-mdx-theme) and post-packing [here](https://github.com/mini2Dx/mini2Dx/tree/master/ui/src/main/resources).
 
 Themes are defined in JSON that declare the visual styling of different elements. The default theme's JSON file can be viewed [here](https://github.com/mini2Dx/mini2Dx/blob/master/ui/src/main/resources/default-mdx-theme.json). Each style has an ID to identify it that be set on UiElements using ```setStyleId```. To ensure no UI errors, there must be a style id named "default" for all elements.
 
