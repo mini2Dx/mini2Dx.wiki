@@ -1,12 +1,12 @@
 ## Keyboard / Mouse / Touchscreen
 
-See [LibGDX Input Handling](https://github.com/libgdx/libgdx/wiki/Input-handling) documentation.
+See [LibGDX Input Handling](https://libgdx.com/wiki/input/input-handling) documentation.
 
 ## Game Controllers
 
 **Requires mini2Dx 1.3.0 or above**
 
-mini2Dx builds on top of [LibGDX's Controller API](https://github.com/libgdx/libgdx/wiki/Controllers) to add explicit mappings and interfaces for common game controllers. The currently supported controllers are:
+mini2Dx builds on top of [LibGDX's Controller API](https://github.com/libgdx/gdx-controllers/wiki) to add explicit mappings and interfaces for common game controllers. The currently supported controllers are:
 
 * Xbox 360 Controller
 * Xbox One Controller
