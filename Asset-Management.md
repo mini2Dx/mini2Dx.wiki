@@ -1,1 +1,1 @@
-See [LibGDX Documentation - Managing your assets](https://github.com/libgdx/libgdx/wiki/Managing-your-assets)
+See [LibGDX Documentation - Managing your assets](https://libgdx.com/wiki/managing-your-assets)
