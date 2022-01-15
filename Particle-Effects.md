@@ -3,7 +3,7 @@ The particle effects functionality is built on top of LibGDX's particle effects.
 The Particle Editor
 ------------------------------
 
-See [LibGDX's Particle Editor documentation](https://github.com/libgdx/libgdx/wiki/2D-Particle-Editor).
+See [LibGDX's Particle Editor documentation](https://libgdx.com/wiki/tools/2d-particle-editor).
 
 Using Particle Effects
 ------------------------------
