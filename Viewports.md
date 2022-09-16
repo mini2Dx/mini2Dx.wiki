@@ -8,7 +8,7 @@ FitViewport
 
 ```Java
 //Constructing the viewport
-Viewport viewport;
+FitViewport fitViewport;
 float gameWidth = 800;
 float gameHeight = 600;
 
